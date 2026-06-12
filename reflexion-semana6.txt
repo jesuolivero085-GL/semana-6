@@ -1,0 +1,7 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes e información de forma estructurada
+porque facilita el procesamiento y análisis de los datos. Cuando la información sigue un formato definido, 
+los sistemas pueden almacenarla y organizarla correctamente. Esto permite responder más rápido a las necesidades de los ciudadanos. 
+Además, ayuda a reducir errores y evita confusiones en la interpretación de los reportes. 
+Los datos estructurados también facilitan la generación de estadísticas y la toma de decisiones. En el caso de incidencias comunitarias, 
+permiten identificar problemas recurrentes y priorizar soluciones. Asimismo, mejoran la comunicación entre la ciudadanía y las instituciones. 
+Gracias a ello se pueden ofrecer servicios más eficientes y transparentes para toda la comunidad.
